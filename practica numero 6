@@ -1,0 +1,20 @@
+var1 = 0
+var2 = 1
+var3 = 0
+def fibonacci (num1):
+    global var1
+    global var2
+    global var3
+    if num1 != 0:
+        var3= var1 + var2
+        var1 = var2
+        var2 = var3
+        fibonacci(num1 -1)
+    else:
+        print(f"el resultado de la suma de fibonacci en la posicion solicitada es {var3}")
+
+        
+     
+     
+        
+fibonacci(8)
